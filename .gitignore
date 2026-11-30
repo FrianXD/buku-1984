@@ -1,0 +1,7 @@
+node_modules/
+data/arsip.json
+data/*.tmp
+data/backup-*.json
+.env
+*.log
+.DS_Store

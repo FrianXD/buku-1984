@@ -1,0 +1,14 @@
+{
+  "name": "arsip-pribadi-1984",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Buku pribadi bertema 1984 dengan perpustakaan, autosave, dan ruang kontrol admin.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
